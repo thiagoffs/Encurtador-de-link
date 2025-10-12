@@ -1,0 +1,19 @@
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  username: postgres
+  password: 88257118
+  host: localhost
+  port: 5432
+
+development:
+  <<: *default
+  database: encurta_link_development
+
+test:
+  <<: *default
+  database: encurta_link_test
+
+production:
+  <<: *default
+  database: encurta_link_production
